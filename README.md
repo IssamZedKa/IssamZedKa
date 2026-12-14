@@ -14,6 +14,8 @@
 
 ## Tools & skills
 
+- AI automation for e-commerce workflows, SEO content and customer support
+
 Shopify · Semrush · Ahrefs · Google Analytics (GA4) · Google Search Console · WordPress · HTML/CSS · Adobe Photoshop · Canva · Microsoft Excel · GitHub
 
 ## Experience
