@@ -38,3 +38,16 @@ Shopify · AI automation · Chatbots · WhatsApp Business · Workflow automation
 Google Ads Search · Google Analytics · Digital Marketing Strategy · WordPress · Canva
 
 📍 Casablanca, Morocco · Remote worldwide · Available immediately · Open to rotating shifts
+
+## Featured projects
+
+| Project | What it proves | Live |
+|---|---|---|
+| [AI Sales Agent for WhatsApp](https://github.com/IssamZedKa/ai-sales-agent-whatsapp) | WhatsApp commerce chat, COD checkout, store demos, n8n Lead CRM workflow | [Demo](https://issamzedka.github.io/ai-sales-agent-whatsapp/) |
+| [COD Guard](https://github.com/IssamZedKa/cod-guard) | Fake-order risk check + WhatsApp confirmation generator (EN/FR/AR) | [Tool](https://issamzedka.github.io/cod-guard/) |
+| [Lead CRM Automation](https://github.com/IssamZedKa/lead-crm-automation) | Lead capture, scoring, CRM pipeline, follow-up drafts | [Demo](https://issamzedka.github.io/lead-crm-automation/) |
+| [Lumière Jewellery](https://github.com/IssamZedKa/jewellery-store-demo) | Concept store, SEO collections, Arabic listings | [Store](https://issamzedka.github.io/jewellery-store-demo/) |
+| [Shopify Profit Calculator](https://github.com/IssamZedKa/shopify-profit-calculator) | True profit per order incl. COD refusals | [Tool](https://issamzedka.github.io/shopify-profit-calculator/) |
+
+Every project repository documents the problem, solution, architecture and
+production setup — start with any README above.
